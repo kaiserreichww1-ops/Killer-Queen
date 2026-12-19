@@ -21,7 +21,7 @@ export const botConfig = {
     // 3 = Watching
     // 4 = Custom
     // 5 = Competing
-    activities: [0
+    activities: [
       {
         name: "Custom Status", // required by Discord API, not shown in the client
         state: "Bite the Dust",     // this is what people actually see
